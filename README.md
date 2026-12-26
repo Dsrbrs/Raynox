@@ -1,36 +1,37 @@
 <p align="center">
-  <img src="image.png" alt="Logo Raynox" width="600">
+  <img src="image.png" alt="Raynox Logo" width="600">
 </p>
 
 <p align="center">
-  <a href="https://discord.gg">Join discord</a>
+  <a href="https://discord.gg">
+    <img src="https://shields.io" alt="Join Discord">
+  </a>
 </p>
 
 # Raynox
 
-A root exploit for Meta Quest 2, 3, 3S
+**Standalone kernel root exploit for Meta Quest 2 (`hollywood`), Quest 3 (`eureka`), and Quest 3S (`panther`).**
 
-Standalone root for Meta Quest 3 (eureka) and Quest 3S (panther) and Quest 2 (hollywod).
+* No bootloader unlock required
+* No Magisk
+* No soft reboot
 
-Doesnt unlock your bootloader. No Magisk. No soft reboot.
+Run it directly on the headset and the process gets `uid=0` in the **running** kernel within seconds (~2s). Nothing is written to `boot.img`, `vbmeta`, or any locked bootloader partition. From there, it installs a SukiSU Nova LKM (KernelSU fork) late-loaded into the running kernel via `ksud`, which sets up the standard `/system/bin/su` without touching the read-only system image.
 
-Run it directly on the headset and the process is uid=0 in the running kernel within seconds (estimate of 2s) nothing is written to boot.img, vbmeta or any locked bootloader partition. From it intsalls a SukiSU Nova LKM (KernelSU fork) late loaded into the running kernel with ksud which installs usual /system/bin/su without touching the read only system image.
-
-The backend is 100% C. No Python anywhere.
+The backend is written in **100% C** — no Python anywhere.
 
 ## Target
 
-| | Quest 3S | Quest 3 |
-| :--- | :--- | :--- |
-| Codename | `panther` | `eureka` |
-| SoC | Snapdragon XR2 Gen 2 | Snapdragon XR2 Gen 2 |
-| Kernel | `5.10.252-g3da587732ff5` | `5.10.252` |
-| OS | Android 14 | Android 14 |
+| | Quest 2 | Quest 3S | Quest 3 |
+| :--- | :--- | :--- | :--- |
+| **Codename** | `hollywood` | `panther` | `eureka` |
+| **SoC** | Snapdragon XR2 Gen 1 | Snapdragon XR2 Gen 2 | Snapdragon XR2 Gen 2 |
+| **Kernel** | *TBA* | `5.10.252-g3da587732ff5` | `5.10.252` |
+| **OS** | Android 12L | Android 14 | Android 14 |
 
-Per OTA offset profiles are built in. Unknown builds are refused rather than guessed.
+> **Note:** Per-OTA offset profiles are built in. Unknown builds are refused rather than guessed.
 
-Developer
-The French Guy @rayzixfr | discord.gg/modvault
+## Credits
 
-Based on Tiramisu
-https://github.com/justbytee/tiramisu/tree/release
+* **Developer:** The French Guy ([@rayzixfr](https://discord.gg))
+* **Based on:** [Tiramisu](https://github.com/justbytee/tiramisu/tree/release) by justbytee
