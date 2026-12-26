@@ -1,11 +1,10 @@
 <p align="center">
-  <img src="Raynox/image.png" alt="" width="600">
+  <img src="image.png" alt="Logo Raynox" width="600">
 </p>
 
 <p align="center">
-  <img src="https://discord.gg/modvault" alt="Join discord" width="600">
+  <a href="https://discord.gg">Join discord</a>
 </p>
-
 
 # Raynox
 
