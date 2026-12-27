@@ -12,6 +12,8 @@
 
 **Standalone kernel root exploit for Meta Quest 2 (`hollywood`), Quest 3 (`eureka`), and Quest 3S (`panther`).**
 
+> **Status: Discontinued for now.** Development is paused because there is currently no reliable CVE exploit available.
+
 * No bootloader unlock required
 * No Magisk
 * No soft reboot
