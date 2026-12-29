@@ -12,7 +12,7 @@
 
 **Standalone kernel root exploit for Meta Quest 2 (`hollywood`), Quest 3 (`eureka`), and Quest 3S (`panther`).**
 
-> **Status: Discontinued for now.** Development is paused because there is currently no reliable CVE exploit available.
+> **Status: In development for now.**
 
 * No bootloader unlock required
 * No Magisk
@@ -36,4 +36,3 @@ The backend is written in **100% C** — no Python anywhere.
 ## Credits
 
 * **Developer:** The French Guy ([@rayzixfr](https://discord.gg))
-* **Based on:** [Tiramisu](https://github.com/justbytee/tiramisu/tree/release) by justbytee
